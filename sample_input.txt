@@ -1,0 +1,29 @@
+# Hospital Management System (Sample Input)
+
+## 1. Introduction
+The Hospital Management System (HMS) is a cloud-based healthcare platform designed to streamline administrative processes, manage patient records, and facilitate communication between doctors and patients.
+
+## 2. Problem Statement
+Current manual processes for booking appointments and managing patient records lead to long wait times, lost data, and inefficiencies in hospital resource management.
+
+## 3. Users / Actors
+- **Patient:** Individuals seeking medical care.
+- **Doctor:** Medical professionals providing care.
+- **Admin:** Hospital staff managing the system and resolving issues.
+
+## 4. Functional Requirements
+- The system must allow patients to register and log in securely.
+- Patients must be able to view doctor availability and book appointments online.
+- Doctors must be able to view their daily appointment schedule.
+- Doctors must be able to update digital medical prescriptions for patients after a consultation.
+- The system must send email notifications to patients 24 hours before their appointment.
+- Admins must be able to add, update, or remove doctors from the system.
+
+## 5. Non-Functional Requirements
+- **Security:** Patient medical records must be encrypted.
+- **Availability:** The system should have 99.9% uptime.
+- **Performance:** The appointment booking page must load in under 2 seconds.
+
+## 6. Constraints
+- Must comply with HIPAA regulations for healthcare data privacy.
+- Development must be completed within 6 months.

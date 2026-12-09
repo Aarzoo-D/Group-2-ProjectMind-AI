@@ -1,0 +1,82 @@
+{
+  "projectDomain": "Healthcare",
+  "requirements": [
+    {
+      "type": "FUNCTIONAL",
+      "description": "The system must allow patients to register and log in securely.",
+      "priority": "HIGH",
+      "relatedModule": "Authentication",
+      "relatedActor": "Patient"
+    },
+    {
+      "type": "NON_FUNCTIONAL",
+      "description": "Patient medical records must be encrypted.",
+      "priority": "HIGH",
+      "relatedModule": "Database Security",
+      "relatedActor": "System"
+    }
+  ],
+  "actors": [
+    {
+      "name": "Patient",
+      "description": "Individuals seeking medical care."
+    },
+    {
+      "name": "Doctor",
+      "description": "Medical professionals providing care."
+    }
+  ],
+  "useCases": [
+    {
+      "title": "Book Appointment",
+      "description": "Patient views doctor availability and schedules an appointment.",
+      "actorName": "Patient"
+    },
+    {
+      "title": "Update Prescription",
+      "description": "Doctor uploads a digital prescription for a patient.",
+      "actorName": "Doctor"
+    }
+  ],
+  "modules": [
+    {
+      "name": "Patient Portal",
+      "purpose": "Allow patients to manage their healthcare.",
+      "features": ["Login", "Book Appointment", "View Prescriptions"]
+    }
+  ],
+  "dbEntities": [
+    {
+      "name": "Patient",
+      "description": "Stores patient details.",
+      "attributes": ["id", "name", "email", "password", "date_of_birth"]
+    }
+  ],
+  "architectureOptions": [
+    {
+      "type": "Microservices Architecture",
+      "description": "A highly scalable cloud architecture.",
+      "advantages": "Highly scalable, independent deployment.",
+      "limitations": "High complexity, difficult to monitor.",
+      "complexity": "HIGH",
+      "scalability": "HIGH",
+      "deployment": "Complex"
+    }
+  ],
+  "diagrams": [
+    {
+      "diagramType": "USE_CASE",
+      "complexityLevel": "SIMPLE",
+      "mermaidCode": "graph TD;\n Patient-->|books|Appointment;\n Doctor-->|updates|Prescription;",
+      "explanation": "A simple use case diagram showing interactions between patients, doctors, and the system."
+    }
+  ],
+  "insights": {
+    "advantages": ["Streamlined processes", "Better patient experience"],
+    "limitations": ["Requires stable internet connection"],
+    "risks": ["Data privacy breaches", "Integration with legacy systems"],
+    "futureScope": ["AI-driven diagnosis", "Telemedicine video calls"],
+    "techStack": ["React.js", "Java Spring Boot", "MySQL", "AWS"],
+    "effortEstimation": "Given the requirements, the MVP can be delivered in approximately 4-6 months with a team of 4 developers."
+  }
+}

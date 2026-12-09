@@ -1,0 +1,15 @@
+
+.env
+.env.*
+!.env.example
+
+node_modules/
+target/
+dist/
+
+*.log
+
+.idea/
+.vscode/
+
+AI-Software-Project-Analyzer-Final.zip

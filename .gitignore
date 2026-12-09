@@ -1,0 +1,12 @@
+﻿.env
+.env.*
+!.env.example
+node_modules/
+target/
+dist/
+.vscode/
+.idea/
+*.log
+AI-Software-Project-Analyzer-Final.zip
+
+backend/startup-error.txt

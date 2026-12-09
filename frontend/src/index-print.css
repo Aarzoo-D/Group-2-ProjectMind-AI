@@ -1,0 +1,12 @@
+
+/* Print Styles for PDF Export */
+@media print {
+  body { background-color: #fff; color: #000; }
+  .sidebar, .dashboard-header, .analysis-nav, .btn-primary, .btn-secondary, .diagram-selector { display: none !important; }
+  .dashboard-content { margin: 0; padding: 0; width: 100%; }
+  .report-preview { box-shadow: none; border: none; padding: 0; }
+  .card { box-shadow: none; border: 1px solid #ccc; break-inside: avoid; }
+  h1, h2, h3, h4, p { color: #000 !important; }
+  .text-secondary { color: #555 !important; }
+  .text-success, .text-warning, .text-error { color: #000 !important; }
+}
